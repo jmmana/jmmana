@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://juancastillo.bio">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=760&lines=I+automate+what+others+do+manually.;UiPath+Architect+%C2%B7+50%2B+robots+in+production;C%23+%2F+.NET+%C2%B7+SQL+Server+since+version+7.0;Private+AI%3A+Ollama%2C+fine-tuning%2C+on-prem+agents;Building+Agent+Viewer+%C2%B7+Watch+your+AI+agents+work" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=760&lines=I+automate+what+others+do+manually.;UiPath+Architect+%C2%B7+50%2B+robots+in+production;C%23+%2F+.NET+%C2%B7+SQL+Server+since+version+7.0;Private+AI%3A+Ollama%2C+fine-tuning%2C+on-prem+agents;Building+SQLGuardLLM+%C2%B7+a+SQL+firewall+for+LLM+agents" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,6 +17,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jmmana&style=flat-square&color=a855f7&label=profile+views" alt="Profile views" />
+  <img src="https://img.shields.io/github/stars/jmmana?affiliations=OWNER&style=flat-square&color=a855f7&label=total+stars&logo=github" alt="Total stars" />
+  <a href="https://github.com/jmmana?tab=followers"><img src="https://img.shields.io/github/followers/jmmana?style=flat-square&color=a855f7&label=follow&logo=github" alt="Follow jmmana" /></a>
 </p>
 
 ---
@@ -57,19 +59,21 @@ I am preparing for full-time doctoral study in Data Science and Artificial Intel
 
 ---
 
-## Featured project · Agent Viewer
+## ⭐ Open source I maintain
 
-<p align="center">
-  <a href="https://github.com/jmmana/Agent-Viewer">
-    <img src="https://raw.githubusercontent.com/jmmana/Agent-Viewer/main/docs/assets/agent-viewer-banner.svg" width="100%" alt="Agent Viewer — Watch your AI agents work." />
-  </a>
-</p>
+Stars come live from GitHub and downloads from PyPI, npm and NuGet.
 
-**An animated virtual office for understanding AI agent collaboration.** A director, team leaders and analysts represent tasks, conversations, meetings and handoffs, alongside token and cost visibility.
+| | Project | What it does | Traction |
+|:-:|---|---|---|
+| 🛡️ | [**SQLGuardLLM**](https://github.com/jmmana/sqlguardllm) | Policy-based SQL firewall for LLM agents and Text-to-SQL. Validates and rewrites generated SQL before it runs. Read-only MCP server included. PyPI · npm · NuGet. | <img src="https://img.shields.io/github/stars/jmmana/sqlguardllm?style=flat-square&color=a855f7&label=stars&logo=github" alt="SQLGuardLLM stars" /> <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjmmana%2Fsqlguardllm%2Fbadges%2Ftotal-endpoint.json&style=flat-square&label=downloads" alt="SQLGuardLLM downloads" /> |
+| 🧩 | [**WarUI**](https://github.com/jmmana/WarUI) | 137 UI components, one live example per feature. Web Components plus React, Angular, Vue and Blazor. | <img src="https://img.shields.io/github/stars/jmmana/WarUI?style=flat-square&color=a855f7&label=stars&logo=github" alt="WarUI stars" /> <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjmmana%2FWarUI%2Fbadges%2Ftotal-endpoint.json&style=flat-square&label=downloads" alt="WarUI downloads" /> |
+| 💬 | [**AskYourData**](https://github.com/jmmana/AskYourData) | AI chat that reasons about your question, asks for what is missing and writes safe SQL on your database. Claude, ChatGPT, Gemini, DeepSeek, Qwen or Ollama. | <img src="https://img.shields.io/github/stars/jmmana/AskYourData?style=flat-square&color=a855f7&label=stars&logo=github" alt="AskYourData stars" /> <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjmmana%2FAskYourData%2Fbadges%2Ftotal-endpoint.json&style=flat-square&label=downloads" alt="AskYourData downloads" /> |
+| 🧰 | [**WarToolsAI**](https://github.com/jmmana/WarToolsAI) | Default-off tool runtime and MCP server for AI agents: 63 deterministic tools with identical SDKs for TypeScript, Python and .NET. | <img src="https://img.shields.io/github/stars/jmmana/WarToolsAI?style=flat-square&color=a855f7&label=stars&logo=github" alt="WarToolsAI stars" /> <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjmmana%2FWarToolsAI%2Fbadges%2Ftotal-endpoint.json&style=flat-square&label=downloads" alt="WarToolsAI downloads" /> |
+| 🕹️ | [**Agent Viewer**](https://github.com/jmmana/Agent-Viewer) | An animated virtual office to watch AI agents collaborate: tasks, meetings, handoffs, tokens and cost. | <img src="https://img.shields.io/github/stars/jmmana/Agent-Viewer?style=flat-square&color=a855f7&label=stars&logo=github" alt="Agent Viewer stars" /> |
 
-I'm building it with the goal of making it **free, downloadable and open source**. The React / TypeScript application and animated Canvas office are available to run locally, with a scripted collaboration simulation, dialogue cards and usage counters. Real agent adapters and packaged releases are the next steps.
+**Also new:** [WarSkills](https://github.com/jmmana/WarSkills) (ready-to-install Agent Skills for Claude Code) · [WarDianDLL](https://github.com/jmmana/WarDianDLL) (DIAN Colombia e-invoicing for .NET, Node.js and Python) · [sqltoviz](https://github.com/jmmana/sqltoviz) (query-aware charts and anomaly detection with local ONNX)
 
-[Explore Agent Viewer](https://github.com/jmmana/Agent-Viewer) · [Share an idea](https://github.com/jmmana/Agent-Viewer/issues/new) · [Follow the project](https://github.com/jmmana/Agent-Viewer/stargazers)
+<p align="center"><sub>If one of these saves you time, a ⭐ helps other people find it.</sub></p>
 
 ---
 
@@ -177,9 +181,9 @@ I'm building it with the goal of making it **free, downloadable and open source*
 
 <sub>Private / client work. Ask me for a demo.</sub>
 
-## 🔬 Open source & research
+## 🔬 Research & experiments
 
-Selected projects in computer vision, agents and applied AI. Explore each repository for its current implementation and documentation.
+Earlier projects in computer vision, agents and applied AI. Explore each repository for its current implementation and documentation.
 
 <p align="center">
   <a href="https://github.com/jmmana/BoneAgeTW2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jmmana&repo=BoneAgeTW2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&description_lines_count=2" alt="BoneAgeTW2" /></a>
@@ -204,9 +208,9 @@ Small, honest, end-to-end repos with **real benchmarks and real evals**, not eye
 | 6 | [enterprise-ai-agent](https://github.com/jmmana/enterprise-ai-agent) | LangGraph agent as an explicit state graph on a local model |
 | 7 | [customer-churn-ml](https://github.com/jmmana/customer-churn-ml) | scikit-learn Pipeline, 3 algorithms compared with cross-validation |
 
-### 🤖 UiPath skills for Claude
+### 🤖 Skills for Claude
 
-[UiPath-Skill-PRO](https://github.com/jmmana/UiPath-Skill-PRO) · [UiPath-Solution-Architect-skill](https://github.com/jmmana/UiPath-Solution-Architect-skill) · [UiPath-Business-Analyst-skill](https://github.com/jmmana/UiPath-Business-Analyst-skill)
+[WarSkills](https://github.com/jmmana/WarSkills) · [UiPath-Skill-PRO](https://github.com/jmmana/UiPath-Skill-PRO) · [UiPath-Solution-Architect-skill](https://github.com/jmmana/UiPath-Solution-Architect-skill) · [UiPath-Business-Analyst-skill](https://github.com/jmmana/UiPath-Business-Analyst-skill)
 
 ---
 
